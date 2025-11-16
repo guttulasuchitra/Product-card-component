@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+
+    <title>Frontend Mentor | Product preview card component</title>
+  </head>
+  <body>
+    <main class="page">
+      <div class="product-card">
+        <picture class="product-image">
+          <!-- Desktop image -->
+          <source
+            srcset="./images/image-product-desktop.jpg"
+            media="(min-width: 600px)"
+          />
+          <!-- Mobile image (default) -->
+          <img
+            src="./images/image-product-mobile.jpg"
+            alt="Gabrielle Chanel perfume bottle on a table"
+            width="600"
+            height="400"
+          />
+        </picture>
+
+        <article class="product-content">
+          <div class="product-category">Perfume</div>
+          <h1 class="product-title">Gabrielle Essence Eau De Parfum</h1>
+          <p class="product-discription">
+            A floral, solar and voluptuous interpretation composed by Olivier
+            Polge, Perfumer-Creator for the House of CHANEL.
+          </p>
+          <div class="procuct-pricing">
+            <span class="product-current">$149.99 </span
+            ><span class="product-old">$169.99 </span>
+          </div>
+          <button class="product-btn">Add to Cart</button>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>
